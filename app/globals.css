@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-headline: 'Newsreader', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#fff8f1] text-[#221b0a] overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .parchment-texture {
+    background-image: url("https://www.transparenttextures.com/patterns/p6.png");
+  }
+
+  .fade-in-section {
+    @apply transition-all duration-1000 ease-out;
+  }
+}
+
+/* Custom Scrollbar agar terlihat lebih klasik */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff2dc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #322214;
+  border-radius: 10px;
+}
