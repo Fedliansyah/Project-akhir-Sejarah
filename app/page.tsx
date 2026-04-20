@@ -6,6 +6,7 @@ import Timeline from '@/components/Timeline';
 import Gallery from '@/components/Gallery';
 import Quiz from '@/components/Quiz';
 import Footer from '@/components/Footer';
+import { HeroScrollDemo } from '@/components/ui/demo';
 
 export default function Home() {
   const [scrollWidth, setScrollWidth] = useState<number>(0);
@@ -38,6 +39,7 @@ export default function Home() {
 
       <Navbar />
       <Hero />
+      <HeroScrollDemo />
       <Timeline />
       <Gallery />
       <Quiz />
